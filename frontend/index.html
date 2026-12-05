@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs Q&amp;A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=99">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <h1>Docs Q&amp;A</h1>
+    <button id="newChat" class="btn primary block">New chat</button>
+
+    <section>
+      <h2>Chats</h2>
+      <ul id="sessions" class="list"></ul>
+    </section>
+
+    <section>
+      <h2>Documents</h2>
+      <ul id="docs" class="list static"></ul>
+      <label class="btn ghost block" for="file">Upload a document</label>
+      <input type="file" id="file" accept=".pdf,.txt,.md" hidden>
+      <p id="uploadMsg" class="hint" role="status"></p>
+    </section>
+  </aside>
+
+  <main>
+    <nav class="tabs" role="tablist">
+      <button id="tabChat" role="tab" aria-selected="true">Chat</button>
+      <button id="tabReview" role="tab" aria-selected="false">Review queue <span id="badge" class="badge" hidden>0</span></button>
+    </nav>
+
+    <section id="chatView">
+      <div id="messages" aria-live="polite"></div>
+      <form id="chatForm">
+        <textarea id="input" rows="1" placeholder="Ask about your documents" aria-label="Your question"></textarea>
+        <button class="btn primary" id="send">Send</button>
+      </form>
+    </section>
+
+    <section id="reviewView" hidden>
+      <div id="reviews"></div>
+    </section>
+  </main>
+</div>
+<script src="app.js?v=99"></script>
+</body>
+</html>

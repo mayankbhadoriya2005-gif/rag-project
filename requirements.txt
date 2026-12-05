@@ -1,0 +1,16 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic-settings>=2.4
+sqlalchemy>=2.0
+psycopg[binary,pool]>=3.2
+langchain>=0.3
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-google-genai>=2.1
+langchain-chroma>=0.2
+chromadb>=0.5
+langgraph>=0.4
+langgraph-checkpoint-postgres>=2.0
+pypdf>=4.0
